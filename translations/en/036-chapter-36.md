@@ -354,7 +354,7 @@ Hawkeye was watching the spire.
 
 Bark was watching his target.
 
-Hawkeye was looking for the person watching the target.
+Hawkeye was watching the person who was watching the target.
 
 The man inside the spire moved very slightly. Then he stopped. His gaze left Scar. Slowly, it moved.
 
