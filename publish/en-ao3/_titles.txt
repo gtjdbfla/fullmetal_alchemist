@@ -35,8 +35,8 @@ AO3 'Chapter Title' 칸에 넣을 제목 / 영어 단어 수
 032-chapter-32	The War That Started Again	2339words
 033-chapter-33	The One Who Isn't Emperor	2316words
 034-chapter-34	One Person	2153words
-035-chapter-35	A Reason to Draw a Sword	2260words
-036-chapter-36	The Last Shot	2065words
+035-chapter-35	A Reason to Draw a Sword	2273words
+036-chapter-36	The Last Shot	2074words
 037-chapter-37	What the War Left Behind	1980words
 038-chapter-38	The Trial	2178words
 039-chapter-39	A Country Without an Emperor	2832words

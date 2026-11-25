@@ -272,6 +272,8 @@ Hawkeye thought for a moment. Nothing had been proved yet.
 
 "I will go and look."
 
+Hawkeye picked up the rifle leaning against the wall.
+
 * * *
 
 The next morning, Hawkeye arrived at the western square first. She hadn't made a separate report to Mustang. There was nothing to report yet.

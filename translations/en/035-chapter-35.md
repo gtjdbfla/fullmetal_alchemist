@@ -200,13 +200,11 @@ Ed tried to block the way, but the crowd shoved him aside. Chenluo didn't even l
 
 "...Damn it."
 
-Ed turned and sprinted for the administrative hall.
+Ed turned and sprinted off to find Ling.
 
 * * *
 
-By sunset, the fighting had spread to three districts.
-
-Ed came running up to Ling, out of breath.
+Ling wasn't at the administrative hall. In the meantime the fighting had spread to three districts, and it was near sunset when Ed, out of breath, finally caught hold of him.
 
 "Chenluo's bringing people! The main road!"
 
