@@ -74,7 +74,7 @@ Ed's chair came back down to the floor. "Why?"
 
 In the afternoon, people gathered.
 
-From the An came representatives, including Chenluo and Xiaolin. Bandages were still wrapped under Chenluo's sleeve. Nine of the twelve An who had been detained for taking Zhenha's money had been released, and they sat in the back row.
+From the An came representatives, including Chenluo and Xiaolin. Nine of the twelve An who had been detained for taking Zhenha's money had been released, and they sat in the back row.
 
 From the Bai came merchants and elders. Zhenha was there too. He had given up his seat as head of the merchant house and was sitting as an elder. Luhan's seat was empty.
 

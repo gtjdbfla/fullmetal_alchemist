@@ -336,7 +336,7 @@ Mustang didn't answer for a long while. "They may know your name..."
 
 "..."
 
-"...but they don't know their country."
+"...but they don't know this country."
 
 Graus couldn't answer.
 
