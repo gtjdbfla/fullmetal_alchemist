@@ -142,7 +142,7 @@ Karsa made roads. Alkahestry read the roads already in the earth. Kairun—
 
 "He didn't look only at the earth."
 
-Wind. Pressure. Vibration. The connections in a structure. Roads that already existed. He carried them on with a single transmutation.
+The weight a pillar bore. The direction a wall held against. The connection between floor and ceiling. Roads that already existed. He carried them on with a single transmutation. Whether he had read water or wind too, Ed didn't know.
 
 That didn't mean Kairun had invented it. At least, there was no basis for saying so. Who he learned it from was unknown. Whether there had been others who read nature the same way was unknown too.
 

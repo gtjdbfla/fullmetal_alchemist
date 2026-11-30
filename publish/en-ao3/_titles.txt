@@ -42,5 +42,5 @@ AO3 'Chapter Title' 칸에 넣을 제목 / 영어 단어 수
 039-chapter-39	A Country Without an Emperor	2825words
 040-chapter-40	The Last Fuhrer	2041words
 041-chapter-41	Who Decides	2072words
-042-chapter-42	The Questions That Remain	2884words
+042-chapter-42	The Questions That Remain	2904words
 043-epilogue	Epilogue: Eastward	2797words
