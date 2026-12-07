@@ -18,6 +18,35 @@ AO3에 올릴 때 필요한 것을 모두 모아 둔 파일이다. 복사할 영
 | AO3 계정 | **작가가 준비** — 없으면 초대 대기열 신청 |
 | 번역 검토 | **작가가 확인 권장** — 머리말의 "revised by me" 문장을 넣으려면 최소한 앞 몇 화는 직접 읽어 본다 |
 
+## 처음 올리는 날 순서 (AO3가 처음일 때)
+
+준비물: 크롬이나 엣지, 메모장, 이 폴더의 `publish/en-ao3/` 파일. AO3 로그인은 직접 한다. AO3 FAQ도 작성 화면에서 바로 쓰지 말고 항상 따로 백업을 두라고 권하는데, 본문 파일이 이미 따로 있으니 그대로 쓰면 된다.
+
+**첫 회차 (작품 만들기)**
+1. 위쪽 메뉴 **Post → New Work**.
+2. 아래 1절 표대로 칸을 채운다. 필수 칸은 Rating, Archive Warnings, Fandoms, Work Title, Language, Work Text 여섯 개다.
+3. **Associations** 부분에서 **"This work has multiple chapters"**를 체크하고 전체 회차 칸에 `44`를 넣는다. 첫 회차 제목 칸이 열리면 `Prologue: The Alchemist Who Can't Use Alchemy`를 넣는다.
+4. Summary 칸에는 2절, Notes 칸(작품 머리말)에는 3절을 붙여 넣는다.
+5. 본문(Work Text):
+   - `publish/en-ao3/000-prologue.html`을 **메모장으로** 연다(브라우저로 열면 안 된다). Ctrl+A로 전체 선택, Ctrl+C로 복사한다.
+   - Work Text 칸 오른쪽 위에 **Rich Text / HTML** 버튼이 있다. 기본은 HTML이고, 반드시 **HTML**이 선택된 상태에서 Ctrl+V로 붙여 넣는다. Rich Text에서 붙여 넣으면 `<p>` 같은 코드가 글자로 그대로 나온다(AO3 FAQ).
+6. 화면 아래의 **Preview**를 눌러 기울임과 장면 구분선이 제대로 나오는지 본다. 괜찮으면 **Post**, 고칠 곳이 있으면 **Edit**.
+
+**나머지 회차 (2~10번째)**
+1. 작품 페이지 위쪽의 **Add Chapter** 버튼을 누른다.
+2. 아래 4절 회차표에서 그 회차의 Chapter Title을 넣는다. 제목을 안 넣으면 "Chapter 2"처럼 번호만 나온다.
+3. 본문은 위 5번과 같은 방법으로 붙여 넣는다.
+4. 4절 표의 "회차 메모" 칸에 문장이 있는 회차(첫날에는 AO3 10회차인 9화 하나뿐)는 Chapter Notes 칸에 붙여 넣는다. 칸 이름이 조금 달라도 같은 칸이다.
+5. **Preview → Post**. 회차 순서대로 하나씩 한다.
+
+**끝났을 때 확인**: 작품 페이지에 `Chapters: 10/44`가 보이고, 첫 화면의 제목·요약·태그가 맞는지 본다.
+
+**자주 틀리는 곳**
+- Rich Text 상태에서 붙여 넣기 (본문에 `<p>`가 보이면 이것이다. 그 회차의 Edit Chapter에서 HTML로 바꿔 다시 붙여 넣는다).
+- 회차 순서가 뒤바뀌는 것 (회차 번호는 올린 순서로 매겨진다. 틀리면 Edit Chapter의 순서 칸으로 바로잡는다).
+- 같은 회차를 두 번 Post하는 것 (한 번 누르고 화면이 바뀔 때까지 기다린다. 중복되면 해당 회차를 지운다).
+- 저장만 하고 Post를 안 하는 것 (초안은 한 달 뒤 지워진다).
+
 ## 1. 작품 정보 (Post → New Work 화면)
 
 | 칸 | 값 |
@@ -48,7 +77,7 @@ AO3에 올릴 때 필요한 것을 모두 모아 둔 파일이다. 복사할 영
 
 ## 3. Beginning Notes (작품 머리말 — "Notes" 칸, 맨 처음 Post할 때 넣는다)
 
-> This story is complete (44 chapters) and will be posted twice a week.
+> This story is complete (44 chapters). I'll post it in batches over the next few weeks.
 >
 > It is set about two years after the Promised Day. Places and people that don't appear in canon, such as the village of Karsa, the An and Bai clans, and the name of Scar's brother, are my own inventions. The theories Ed forms along the way are speculation, and several of them turn out to be wrong.
 >
@@ -112,11 +141,20 @@ AO3는 프롤로그를 1회차로 세므로 AO3 번호가 원고 회차보다 �
 
 ## 5. 업로드 일정
 
-- 첫날: AO3 1~4회차(프롤로그~3화)를 한 번에 올린다. 첫 방문자가 몇 화를 이어 읽고 판단할 수 있게 하기 위해서다.
-- 그 뒤: 주 2회(예: 수·토), 한 번에 1회차씩. 4회차 이후 40회차가 남으므로 약 20주가 걸린다.
-- 더 빨리 끝내고 싶으면 주 3회로 올려도 된다(약 14주). 새 회차가 올라올 때마다 작품이 팬덤 최신 목록 맨 위로 올라오므로, 한꺼번에 올리는 것보다 나눠 올리는 편이 노출이 많다.
-- AO3에는 예약 게시가 없다. 초안(Draft)은 저장 후 약 한 달이 지나면 자동 삭제되므로 미리 쌓아 두지 말고 올리는 날 바로 Post한다.
-- 한국어 원고를 고치면 해당 화의 영어판도 고치고 빌드한 뒤, AO3에서 그 회차의 **Edit Chapter**로 본문을 다시 붙여 넣는다.
+이미 완결된 작품이라 길게 늘이지 않고 이야기 덩어리 단위로 3주 안에 끝낸다. AO3 검색에는 "완결작만 보기" 필터가 있는데, 44회차가 모두 올라가기 전에는 연재 중으로 분류되어 그 필터에 잡히지 않는다.
+
+| 순서 | 원고 회차 | AO3 회차 | 분량 | 끝맺는 지점 |
+|---|---|---|---|---|
+| 1 (첫날) | 프롤로그~9화 | 1~10 | 약 20,200단어 | 카르사 도착 |
+| 2 | 10~15화 | 11~16 | 약 14,600단어 | 란시에서 정보가 퍼짐 |
+| 3 | 16~24화 | 17~25 | 약 18,700단어 | 무란허 사람들이 란시로 향함 |
+| 4 | 25~30화 | 26~31 | 약 14,800단어 | 루한의 "내가 황제였다면" |
+| 5 | 31~36화 | 32~37 | 약 13,400단어 | 이슈발 전쟁의 절정 |
+| 6 | 37화~에필로그 | 38~44 | 약 16,800단어 | 완결 |
+
+- 간격은 3~4일이 적당하다. 3번(9회차)이 부담되면 17~21화와 22~25화 두 번으로 나눈다.
+- AO3에는 예약 게시가 없다. 초안(Draft)은 만든 지 한 달이 지나면 자동 삭제되므로(AO3 FAQ) 미리 쌓아 두지 말고 올리는 날 바로 Post한다.
+- 한국어 원고를 고치면 해당 화의 영어판도 고치고 빌드한 뒤, AO3에서 그 회차의 **Edit Chapter**(회차 제목 위에 있는 버튼)로 본문을 다시 붙여 넣는다.
 
 ## 6. 홍보 문구 (선택, Tumblr·Reddit·X용)
 
