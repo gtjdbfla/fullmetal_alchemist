@@ -158,6 +158,6 @@ AO3는 프롤로그를 1회차로 세므로 AO3 번호가 원고 회차보다 �
 
 ## 6. 홍보 문구 (선택, Tumblr·Reddit·X용)
 
-> Ed Elric can't use alchemy anymore, so he goes looking for where it came from. A complete post-canon FMA mystery: a hidden desert village, Hohenheim's four-hundred-year-old trail, Emperor Ling's clan politics, and a war someone in Ishval wants Mustang to lose. Posting twice a week on AO3.
+> Ed Elric can't use alchemy anymore, so he goes looking for where it came from. A complete post-canon FMA mystery: a hidden desert village, Hohenheim's four-hundred-year-old trail, Emperor Ling's clan politics, and a war someone in Ishval wants Mustang to lose. Posting in batches on AO3 over the next few weeks.
 
 Reddit r/FullmetalAlchemist는 자작 홍보 규칙이 있으므로 올리기 전에 규칙을 확인한다.
