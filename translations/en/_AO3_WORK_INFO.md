@@ -77,15 +77,18 @@ AO3에 올릴 때 필요한 것을 모두 모아 둔 파일이다. 복사할 영
 
 ## 3. Beginning Notes (작품 머리말 — "Notes" 칸, 맨 처음 Post할 때 넣는다)
 
+스포일러 없이 쓴 판이다. 지명·부족 이름은 빼고 "원작에 없는 창작 요소가 있다"고만 적었다.
+
 > This story is complete (44 chapters). I'll post it in batches over the next few weeks.
 >
-> It is set about two years after the Promised Day. Places and people that don't appear in canon, such as the village of Karsa, the An and Bai clans, and the name of Scar's brother, are my own inventions. The theories Ed forms along the way are speculation, and several of them turn out to be wrong.
+> It is set about two years after the Promised Day. Some places, clans, and people in this story don't appear in canon; they are my own inventions. The theories Ed forms along the way are his own speculation, not canon.
 >
 > Content note: later chapters include war, political violence, and the deaths of civilians, including a child. None of it is graphic, but please read with care.
 >
 > The English text is a translation of my Korean original, drafted with AI assistance and revised by me.
 
-마지막 문단(번역 방식)은 작가 선택이다. AO3는 AI 보조 번역을 금지하지 않지만 표기를 기대하는 독자가 많아 넣는 쪽을 권한다. 넣지 않으려면 그 문단만 지운다.
+- 셋째 문단(Content note)은 읽는 사람을 보호하는 경고라서 남겼다. 이 작품은 Archive Warnings를 "Creator Chose Not To Use Archive Warnings"로 두므로 이 문단이 경고 역할을 한다. 더 줄이고 싶으면 "later chapters include war and the deaths of civilians" 정도로 줄인다.
+- 마지막 문단(번역 방식)은 작가 선택이다. AO3 이용약관과 FAQ에서 AI 보조 글을 막는 문장은 찾지 못했다(2026-12 확인). AO3 독자 중에는 표기를 기대하는 사람이 많아 넣는 쪽을 권한다. 넣지 않으려면 그 문단만 지운다.
 
 ## 4. 회차표 (Add Chapter할 때 보는 표)
 
