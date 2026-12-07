@@ -67,11 +67,11 @@ AO3에 올릴 때 필요한 것을 모두 모아 둔 파일이다. 복사할 영
 
 ## 2. Summary
 
+스포일러 없이 설정(약속의 날 2년 뒤, 노트, 동쪽 여행)까지만 적었다.
+
 > Two years after the Promised Day, Edward Elric can't use alchemy anymore. He can still ask questions.
 >
-> A dead Ishvalan scholar's notebook sends him and Scar across the desert to a hidden village that moves stone and water without a single transmutation circle, and to four-hundred-year-old records of a golden-eyed traveler from the west.
->
-> In Xing, Emperor Ling is learning what one man's good decisions can't fix. In Ishval, Fuhrer Mustang is about to find out who wants a war, and why.
+> A letter from Alphonse and a dead scholar's notebook send him east, toward Ishval, Xing, and a mystery that began long before he was born.
 >
 > A complete post-canon mystery about where alchemy came from, who gets to decide, and what you do when no one has the whole answer.
 
@@ -158,6 +158,6 @@ AO3는 프롤로그를 1회차로 세므로 AO3 번호가 원고 회차보다 �
 
 ## 6. 홍보 문구 (선택, Tumblr·Reddit·X용)
 
-> Ed Elric can't use alchemy anymore, so he goes looking for where it came from. A complete post-canon FMA mystery: a hidden desert village, Hohenheim's four-hundred-year-old trail, Emperor Ling's clan politics, and a war someone in Ishval wants Mustang to lose. Posting in batches on AO3 over the next few weeks.
+> Ed Elric can't use alchemy anymore, so he goes looking for where it came from. A complete post-canon FMA mystery about Ishval, Xing, and what alchemy actually is. Posting in batches on AO3 over the next few weeks.
 
 Reddit r/FullmetalAlchemist는 자작 홍보 규칙이 있으므로 올리기 전에 규칙을 확인한다.
