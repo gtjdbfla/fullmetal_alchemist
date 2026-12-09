@@ -26,7 +26,7 @@ And the next. "This is a prayer site too."
 
 Graus looked down at the map. "If all of that is excluded, can the strata be properly confirmed?"
 
-"I don't know."
+"I do not know."
 
 "You excluded them without knowing?"
 

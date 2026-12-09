@@ -248,7 +248,7 @@ That afternoon, Graus entered Brandt's office. He looked young for the insignia 
 
 "Brigadier General Graus."
 
-"Assemblyman Brandt."
+"Councilman Brandt."
 
 They shook hands.
 

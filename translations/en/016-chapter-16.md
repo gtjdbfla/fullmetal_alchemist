@@ -46,7 +46,7 @@ When Ed heard the price, his eyes widened. "It's just a pretty rock."
 
 "...No."
 
-What troubled Ed wasn't Furong's box. It was the interest in his eyes when he wondered how much of the same stone lay in Ishval.
+What troubled Ed wasn't the gem Furong had brought. It was the interest in his eyes when he wondered how much of the same stone lay in Ishval.
 
 Furong came to the point. "I understand it was found in Ishval."
 
