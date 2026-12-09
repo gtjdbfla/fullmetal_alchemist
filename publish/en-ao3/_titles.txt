@@ -10,7 +10,7 @@ AO3 'Chapter Title' 칸에 넣을 제목 / 영어 단어 수
 007-chapter-07	The Good Fuhrer	2063words
 008-chapter-08	Records from the East	1850words
 009-chapter-09	Into the Desert	2334words
-010-chapter-10	The People Who Erased the Road	2741words
+010-chapter-10	The People Who Erased the Road	2744words
 011-chapter-11	The Road His Brother Walked	2248words
 012-chapter-12	The Flowing Earth	2356words
 013-chapter-13	The Man from the West	2400words

@@ -518,7 +518,7 @@ He didn't take his eyes off the ledger.
 
 The corners of Ed's mouth lifted. "Obviously."
 
-Scar lay down with the look of a man who did not understand.
+Scar leaned back against the wall with the look of a man who did not understand.
 
 Ed went back to the record. Outside the window, water flowed and wind passed between the cliffs. It was movement that would have been there hundreds of years ago too.
 
