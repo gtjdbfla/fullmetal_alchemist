@@ -214,7 +214,7 @@ Nadir's expression hardened. "I don't know."
 
 "..."
 
-"Didn't I tell you it was hard?"
+"That's why it's hard."
 
 Ed nodded. "Yeah, that's true."
 
@@ -234,7 +234,7 @@ Ed blinked. "How is that a reason to open it?"
 
 "We succeeded in surviving. So now we can ask about other things."
 
-Scar looked at Majid. It was close to what he had heard yesterday.
+Scar looked at Majid. It was close to what he had heard that morning.
 
 Majid went on. "We erased the road, and we protected ourselves."
 

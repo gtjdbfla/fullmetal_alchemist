@@ -294,7 +294,7 @@ That was all.
 
 "Third Platoon holds this line." His finger moved across the map. "The reserve swings around this way."
 
-Someone asked, "Enemy numbers are larger than expected."
+Someone said, "Enemy numbers are larger than expected."
 
 Bradley didn't even raise his head. "And?"
 

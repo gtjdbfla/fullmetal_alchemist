@@ -212,7 +212,7 @@ Ed pointed at the old map. "If this road existed again..."
 
 Lien looked at him. "Could it?"
 
-"Not the road through Karsa."
+"Not that same road."
 
 "Why?"
 

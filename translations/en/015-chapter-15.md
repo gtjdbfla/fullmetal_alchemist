@@ -1,6 +1,6 @@
 # Chapter 15: The City at the Western Edge
 
-It was the fourth day since they'd left Karsa.
+It was the fourth day since he'd left Karsa.
 
 Ed stood in the middle of the road and flipped the map over. Turned it around again. Held it up to the sunlight.
 

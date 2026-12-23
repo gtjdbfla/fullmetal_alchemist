@@ -428,7 +428,7 @@ Ed read the last sentence again.
 
 **How far does the movement of the earth extend?**
 
-And for the first time, he thought of a word that had come to him from Xing.
+And once again, he thought of a word that had come to him from Xing.
 
 *The Dragon's Pulse.*
 
