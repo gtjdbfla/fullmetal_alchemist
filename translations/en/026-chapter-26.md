@@ -2,7 +2,7 @@
 
 The day after Kairun died, a fourth version of the story was already circulating in Lansi.
 
-The first was that the An clan had tried to kill the emperor. The second, that the emperor had imprisoned the An people. The third, that the Bai clan had been directing the An from behind the scenes.
+The first was that the An had tried to kill the Emperor. The second, that the Emperor had imprisoned the An people. The third, that the Bai had been directing the An from behind the scenes.
 
 And the fourth—
 
@@ -10,7 +10,7 @@ And the fourth—
 
 Ed stopped. Two merchants beside the road were speaking quite seriously.
 
-"The emperor?"
+"The Emperor?"
 
 "They say he wants to abolish all the clans."
 
@@ -18,7 +18,7 @@ Ed stopped. Two merchants beside the road were speaking quite seriously.
 
 "To take everything for himself, I suppose."
 
-"But the emperor's already the emperor."
+"But the Emperor's already the Emperor."
 
 "Exactly. He wants even more."
 
@@ -34,13 +34,13 @@ That was the problem.
 
 * * *
 
-As Ed entered the administrative offices, the plate in front of Ling sat cold, barely touched.
+As Ed entered the government office, the plate in front of Ling sat cold, barely touched.
 
 "Not eating?"
 
 "No appetite."
 
-"The emperor?"
+"The Emperor?"
 
 "Emperors have appetites too."
 
@@ -138,7 +138,7 @@ Xiaolin's eyes widened. The welcoming expression stiffened a beat later.
 
 "I was."
 
-"Is it true? Someone from the An clan attacked His Majesty—"
+"Is it true? Someone from the An attacked His Majesty—"
 
 "A man named Kairun. He's dead."
 
@@ -152,7 +152,7 @@ Ed looked at Xiaolin for a moment.
 
 "Investigation..."
 
-"Ling said Kairun did it, not the An clan."
+"Ling said Kairun did it, not the An."
 
 Ed shrugged.
 
@@ -340,7 +340,7 @@ The second.
 
 The third.
 
-Unreadable characters continued. Xiaolin read out only the ones he could make out. Ed's finger slid slowly downward.
+Unreadable characters continued. Xiaolin read out only the ones she could make out. Ed's finger slid slowly downward.
 
 Then it stopped.
 
@@ -364,7 +364,7 @@ His hand went rigid.
 
 He remembered the record in Karsa.
 
-**He did not claim to know everything in this place.**
+**He did not claim to know everything of this place.**
 
 **He took what he had learned and headed east.**
 
@@ -380,7 +380,7 @@ Ed kept his mouth closed for a moment.
 
 "Yeah."
 
-Xiaolin looked back and forth between Ed and the mural. He started to make a joke, then shut his mouth.
+Xiaolin looked back and forth between Ed and the mural. She started to make a joke, then shut her mouth.
 
 Ed looked up again at the man in the mural.
 
@@ -396,7 +396,7 @@ After a moment, Xiaolin asked carefully, "But why is your father in a mural this
 
 "It's complicated."
 
-Ed returned to the tablet. Below the name was another short record in An writing. Xiaolin read out the characters he recognized.
+Ed returned to the tablet. Below the name was another short record in An writing. Xiaolin read out the characters she recognized.
 
 A man from the west. He spoke of what he knew. And asked about this place's water, wind, and earth.
 
@@ -600,15 +600,17 @@ Xiaolin pointed toward Haojin.
 
 Ed recalled Kairun's final words.
 
-**Whether our land is ours. Does the emperor decide that too?**
+**Whether our land is ours. Does the Emperor decide that too?**
 
-"Hard-liners."
+"Hardliners."
 
 "Yes."
 
 "Ling can look into that."
 
-Ed turned away without much interest. Then Xiaolin stopped.
+Ed turned away without much interest.
+
+It was the next day, back in Haojin, that Xiaolin stopped walking.
 
 "Huh?"
 
@@ -640,7 +642,7 @@ Ed came back. "Is it strange for Lansi goods to be in Haojin?"
 
 "Not at all."
 
-Xiaolin shook their head. "They go back and forth all the time."
+Xiaolin shook her head. "They go back and forth all the time."
 
 "Then what's the problem?"
 
@@ -674,7 +676,7 @@ Ed tapped a box.
 
 Belatedly, he remembered the story he had heard in Lansi the morning he left.
 
-**The Bai clan had been directing the An from behind the scenes.**
+**The Bai had been directing the An from behind the scenes.**
 
 He had thought it was nonsense. It might still be nonsense.
 
@@ -698,6 +700,6 @@ Xiaolin nodded.
 
 "What is?"
 
-"More than anything else we've found today."
+"More than anything else we've found so far."
 
 "Shut up."

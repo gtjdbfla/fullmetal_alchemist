@@ -50,7 +50,9 @@ Ed looked at the road again. When he had first heard the words "southern trade r
 
 * * *
 
-Haojin was too small to call a city, but it was where goods from the surrounding villages gathered. Houses and shops lined the inside of a low earthen wall, and medicinal herbs were laid out in rows to dry on wide wooden platforms.
+On the third day, they reached Haojin.
+
+It was too small to call a city, but it was where goods from the surrounding villages gathered. Houses and shops lined the inside of a low earthen wall, and medicinal herbs were laid out in rows to dry on wide wooden platforms.
 
 When Xiaolin walked in, people greeted her from all sides.
 
@@ -172,7 +174,7 @@ The road.
 
 Farther south of Haojin, the houses thinned out. Wide pastureland appeared in their place. Flocks of goats and sheep could be seen in the distance.
 
-Before the afternoon was over, they reached Mulanhe. It was smaller than Haojin. The houses were scattered far apart, and at its center was a large well ringed with old stones.
+Before the next afternoon was over, they reached Mulanhe. It was smaller than Haojin. The houses were scattered far apart, and at its center was a large well ringed with old stones.
 
 Chenluo was standing in front of it. "You're late."
 

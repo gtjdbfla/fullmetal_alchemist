@@ -72,7 +72,7 @@ A Bai merchant. A man who had handled Lansi's trading network for a long time. A
 
 Ed put the paper down. A rumor he'd heard a few days ago came back to him.
 
-**The Bai were moving the An from behind the scenes.**
+**The Bai had been directing the An from behind the scenes.**
 
 "...So it was true?"
 
@@ -412,7 +412,7 @@ Ed saw it, but he didn't step in. It wasn't his problem. Not yet, at least.
 
 * * *
 
-Chenluo stayed in Lansi until that evening. Ed went to find him.
+Chenluo was still in Lansi that evening. Ed went to find him.
 
 Before Ed could open his mouth, Chenluo asked first. "Kairun. Is he getting a funeral?"
 

@@ -180,7 +180,7 @@ Two more days later. An old warehouse on the outskirts of Mulanhe.
 
 It was where people gathered who hated the very idea of the imperial court meddling in An affairs. People called them the hardliners. People who used the pastures. Small merchants. Haulers who went back and forth to Haojin.
 
-And in the middle of them sat the young man who had questioned Ling a few days earlier.
+And in the middle of them sat the young man who had questioned Ling at the market.
 
 Kairun.
 

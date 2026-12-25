@@ -18,7 +18,7 @@ Kairun's turn came. A guard looked over his waist and sleeves.
 
 "Yes."
 
-"You're meeting the emperor empty-handed?"
+"You're meeting the Emperor empty-handed?"
 
 "I came to talk."
 
@@ -44,7 +44,7 @@ Passing through the gate, Kairun looked around Lansi. Goods brought in from the 
 
 * * *
 
-"The people from the An clan have arrived."
+"The people from the An have arrived."
 
 At Furong's words, Ed set down his food.
 
@@ -78,7 +78,7 @@ Ed's hand stopped. Furong smiled.
 
 "Who said I was going?!"
 
-Ten minutes later, Ed was on his way to the administrative offices.
+Ten minutes later, Ed was on his way to the government office.
 
 * * *
 
@@ -126,11 +126,11 @@ Ling paused. "We'll investigate—"
 
 "In a process the imperial court has decided on?"
 
-The room went quiet. Arms folded, Ed watched them. It wasn't very different from what he'd heard in Mulanhe a few days earlier.
+The room went quiet. Arms folded, Ed watched them. It wasn't very different from what he'd heard in Mulanhe.
 
 But this time it wasn't Chenluo who spoke. Kairun, seated behind him, opened his mouth.
 
-Ed remembered that face. It was the man who had asked Ling at the Mulanhe market, "Doesn't protecting us mean someone could take it away?"
+Ed remembered that face. It was the man who had asked Ling at the Mulanhe market, "To protect something, doesn't that mean someone could take it away?"
 
 "Why do we need your permission to protect our own land?"
 
@@ -148,11 +148,11 @@ His voice wasn't loud.
 
 "It was an emperor who took it. An emperor who returned it. An emperor who protects it. An emperor who builds the roads. An emperor who closes them."
 
-Kairun asked, "In the end, you're the one who decides."
+Kairun said, "In the end, you're the one who decides."
 
 Ling said nothing.
 
-"Whether our land is ours," Kairun said. "Does the emperor decide that too?"
+"Whether our land is ours," Kairun said. "Does the Emperor decide that too?"
 
 "No," Ling answered.
 
@@ -184,7 +184,7 @@ Kairun stopped.
 
 "Your hands."
 
-Kairun looked down at them. "Are you on the emperor's side?"
+Kairun looked down at them. "Are you on the Emperor's side?"
 
 "What?"
 
@@ -462,7 +462,7 @@ Ling looked at the guards.
 
 "But he attacked Your Majesty—"
 
-"Kairun did," Ling cut in. "The An clan didn't."
+"Kairun did," Ling cut in. "The An didn't."
 
 No one answered.
 
@@ -514,9 +514,9 @@ Ed didn't answer. He couldn't explain it yet.
 
 * * *
 
-The imperial investigation began that evening. Kairun's lodgings. The people who had accompanied him. His route to Lansi. His connections within the An clan. The people he had recently contacted.
+The imperial investigation began that evening. Kairun's lodgings. The people who had accompanied him. His route to Lansi. His connections among the An. The people he had recently contacted.
 
-His belongings were brought from his room and laid out on a table in the administrative offices. Money. Dried provisions. Travel supplies. Clothes. A few documents. An old metal ornament and assorted odds and ends. Nothing looked remarkable.
+His belongings were brought from his room and laid out on a table in the government office. Money. Dried provisions. Travel supplies. Clothes. A few documents. An old metal ornament and assorted odds and ends. Nothing looked remarkable.
 
 Lan Fan checked the investigation's findings with the officer in charge of security, while Ling took separate statements from Chenluo and the others. No one emerged who had known Kairun would attack. At least, not on the first day.
 
@@ -604,7 +604,7 @@ Ling paused. "...That's what you want to know?"
 
 "You're investigating that."
 
-Ling stared at him in disbelief. "I'm the emperor."
+Ling stared at him in disbelief. "I'm the Emperor."
 
 "Exactly."
 

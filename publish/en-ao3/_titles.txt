@@ -22,13 +22,13 @@ AO3 'Chapter Title' 칸에 넣을 제목 / 영어 단어 수
 019-chapter-19	The Emperor's People	2175words
 020-chapter-20	How to Become an Emperor	1796words
 021-chapter-21	The Second Ling	2176words
-022-chapter-22	A Road Opens Both Ways	2093words
+022-chapter-22	A Road Opens Both Ways	2101words
 023-chapter-23	A Good Material	1786words
-024-chapter-24	Two Futures	2004words
-025-chapter-25	The Man Who Would Kill the Emperor	2590words
-026-chapter-26	Footsteps	2824words
-027-chapter-27	The One Who Crosses the Line	2193words
-028-chapter-28	A War Without Fire	2666words
+024-chapter-24	Two Futures	2003words
+025-chapter-25	The Man Who Would Kill the Emperor	2585words
+026-chapter-26	Footsteps	2828words
+027-chapter-27	The One Who Crosses the Line	2194words
+028-chapter-28	A War Without Fire	2667words
 029-chapter-29	How to Move a Fuhrer	1990words
 030-chapter-30	Son of the Bai	2577words
 031-chapter-31	Three Shots	2218words

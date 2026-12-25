@@ -108,7 +108,7 @@ Reports had been piling up at the government office since morning.
 
 A map of Lansi was spread on the table. Ling pointed to several places on it. "Post guards around the An and Bai merchant houses, the same number on each side."
 
-One official asked, "Some places carry different levels of risk."
+One official said, "Some places carry different levels of risk."
 
 "I know."
 
@@ -474,9 +474,9 @@ This time it was Ling who'd said it first.
 
 * * *
 
-Around sunset, Xiaolin came up to Lansi. She hadn't sold a single sack of herbs.
+Around sunset, Xiaolin came to the government office. She hadn't sold a single sack of herbs.
 
-"When the Haojin merchants heard about the unrest in Lansi, they all stopped trading. A week's worth of herbs is drying out as it is."
+"The Haojin merchants here in Lansi have all stopped trading because of the unrest. A week's worth of herbs is drying out as it is."
 
 "How is that your fault?"
 
